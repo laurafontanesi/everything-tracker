@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everything Tracker</title>
+<style>
+/*STYLES*/
+</style>
+</head>
+<body>
+<header class="topbar">
+  <h1>Everything Tracker</h1>
+  <span class="meta" id="meta"></span>
+  <nav>
+    <a href="#overview">Overview</a><a href="#year">This year</a><a href="#month">This month</a>
+    <a href="#rhythm">Rhythm</a><a href="#discovery">Discovery</a><a href="#top">Top</a><a href="#concerts">Concerts</a>
+    <a href="#genres" id="nav-genres">Genres</a><a href="#countries" id="nav-countries">Countries</a><a href="#eras" id="nav-eras">Eras</a><a href="#watchlist" id="nav-watchlist">Watchlist</a><a href="#films" id="nav-films">Films</a>
+  </nav>
+</header>
+<main class="sheet">
+  <section id="overview">
+    <h2>Overview</h2>
+    <div class="tiles" id="tiles"></div>
+    <h3>Scrobbles per month</h3>
+    <div class="chart" id="chart-months"></div>
+    <h3>Scrobbles per year</h3>
+    <div class="chart" id="chart-years"></div>
+  </section>
+  <section id="year">
+    <h2>This year</h2>
+    <p class="lead" id="year-lead"></p>
+    <div class="legend" id="year-legend"></div>
+    <div class="chart" id="chart-year"></div>
+  </section>
+  <section id="month">
+    <h2>This month</h2>
+    <p class="lead" id="month-lead"></p>
+    <div class="grid2">
+      <div><h3 id="month-bars-title"></h3><div class="chart" id="chart-month-bars"></div></div>
+      <div><h3>Day by day</h3><div class="legend" id="month-legend"></div><div class="chart" id="chart-month-days"></div></div>
+    </div>
+  </section>
+  <section id="rhythm">
+    <h2>Rhythm</h2>
+    <p class="lead">When I listen, in local time. Darker cells mean more scrobbles.</p>
+    <div class="toggle" id="rhythm-toggle"></div>
+    <div class="chart" id="chart-week"></div>
+    <h3>Through the year</h3>
+    <div class="legend" id="season-legend"></div>
+    <div class="chart" id="chart-season"></div>
+  </section>
+  <section id="discovery">
+    <h2>Discovery</h2>
+    <p class="lead">An artist counts as new in the month of their first scrobble.</p>
+    <h3>New artists per month</h3>
+    <div class="chart" id="chart-new"></div>
+    <div class="grid2">
+      <div><h3>New this month</h3><ol class="list" id="list-new"></ol></div>
+      <div><h3>Back after two years or more</h3><ol class="list" id="list-back"></ol></div>
+    </div>
+  </section>
+  <section id="top">
+    <h2>Top</h2>
+    <div class="toggle" id="top-toggle"></div>
+    <h3>Artists</h3><div class="cards" id="top-artists"></div>
+    <h3>Albums</h3><div class="cards" id="top-albums"></div>
+  </section>
+  <section id="concerts">
+    <h2>Concerts</h2>
+    <div id="concerts-body"></div>
+  </section>
+  <section id="genres">
+    <h2>Genres</h2>
+    <p class="lead" id="genres-lead"></p>
+    <div id="genres-body"></div>
+  </section>
+  <section id="countries">
+    <h2>Countries</h2>
+    <p class="lead" id="countries-lead"></p>
+    <div id="countries-body"></div>
+  </section>
+  <section id="eras">
+    <h2>Eras</h2>
+    <p class="lead" id="eras-lead"></p>
+    <div id="eras-body"></div>
+  </section>
+  <section id="watchlist">
+    <h2>Watchlist</h2>
+    <p class="lead" id="watchlist-lead"></p>
+    <div class="toggle" id="watchlist-toggle"></div>
+    <div class="films" id="watchlist-body"></div>
+  </section>
+  <section id="films">
+    <h2>Films</h2>
+    <div id="films-body"></div>
+  </section>
+  <section id="credits">
+    <p class="note" id="credits-body"></p>
+  </section>
+</main>
+<div class="tooltip" id="tooltip"></div>
+<!--DATA-->
+<!--SCRIPTS-->
+</body>
+</html>
